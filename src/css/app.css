@@ -223,9 +223,8 @@ input[type=range] { width: 100%; min-height: var(--touch); accent-color: var(--p
   padding-inline: var(--sp-sm); text-align: center; text-decoration: none; line-height: 1.2; }
 
 
-/* PostFinance look: yellow header with the PostFinance logo (as on postfinance.ch),
-   pale teal page, white cards. */
-.app-header { background: var(--yellow); border-bottom-color: var(--yellow-dark); }
+/* App look: green header with the PostFinance logo, pale teal page, white cards. */
+.app-header { background: var(--green); border-bottom-color: var(--green-dark); }
 .app { background: var(--surface-subtle); }
 .card, .summary, .tabbar { background: var(--surface); }
 .app-header__title--logo { display: flex; align-items: center; line-height: 0; }
