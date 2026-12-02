@@ -3,7 +3,7 @@
     "brand": {
       "yellow": {
         "value": "#FFCC00",
-        "use": "primary button background and the app header behind the PostFinance logo (with text.primary, 11.1:1). Never text, never an icon on white."
+        "use": "primary button background (with text.primary, 11.1:1). Never text, never an icon on white."
       },
       "yellowDark": {
         "value": "#E6B800",
@@ -28,6 +28,14 @@
       "petrolLight": {
         "value": "#70BFC2",
         "use": "light teal: non-recurring essentials in spending charts, with a 1px petrol outline (2.1:1 on white). Never text."
+      },
+      "green": {
+        "value": "#7CCB5A",
+        "use": "app header bar behind the PostFinance logo (petrol 4.9:1 on it). Never text."
+      },
+      "greenDark": {
+        "value": "#5FAE3E",
+        "use": "app header bottom border"
       },
       "red": {
         "value": "#D80A09",

@@ -36,7 +36,7 @@ Every bubble also has a label or icon, and the list below groups the same catego
 For the PostFinance challenge, the app uses the PostFinance brand assets supplied by the team (files in `public/brand/`):
 
 - The favicon and app icons use the PostFinance mark.
-- The app header shows the PostFinance logo (`postfinance-logo-600.png`, 40px high) on a PostFinance yellow bar, as on postfinance.ch. The app name "Beyond the List" stays in the heading for screen readers.
+- The app header shows the PostFinance logo (`postfinance-logo-600.png`, 40px high) on a green bar (`green` token). The app name "Beyond the List" stays in the heading for screen readers.
 - Use only the supplied files, unchanged (no recolouring, stretching or cropping). No logos of any other bank.
 
 History: until 2026-11-25 logos were not allowed inside app screens (exception for icons by Alvaro, 2026-11-21). The team changed this for the demo.

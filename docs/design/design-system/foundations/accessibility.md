@@ -7,7 +7,7 @@ Target: WCAG 2.2 AA. Text needs 4.5:1, icons and borders 3:1.
 | Colour | On white | On subtle | Use |
 |---|---:|---:|---|
 | text.primary #10201F on yellow | 11.1 | – | primary button label |
-| petrol #004B5A on yellow | 6.4 | – | header (logo wordmark, language picker) |
+| petrol #004B5A on green #7CCB5A | 4.9 | – | header (logo wordmark) |
 | text.secondary #4A5A5C | 7.2 | 6.6 | secondary text |
 | text.muted #616F70 | ≥4.6 | ≥4.6 | captions, original line names |
 | petrol #004B5A | 9.7 | 8.9 | links, chips, marker |

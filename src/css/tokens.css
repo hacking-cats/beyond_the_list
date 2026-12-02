@@ -6,6 +6,7 @@
   --light-blue: #7FD1E8;                         /* decorative only */
   --red: #D80A09;                                /* PostFinance alert red: could-cut-back spending */
   --petrol-light: #70BFC2;                       /* light teal: non-recurring essentials in spending charts; never text */
+  --green: #7CCB5A;  --green-dark: #5FAE3E;     /* app header bar behind the logo; petrol on it 4.9:1; never text */
 
   --surface: #FFFFFF; --surface-subtle: #EEF6F6; --surface-inverse: #0E1A1C;
   --tint-attention: #FFF6DB; --tint-action: #FFEDE8; --tint-info: #D6EBEB;
