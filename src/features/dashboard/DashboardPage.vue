@@ -14,8 +14,8 @@ const i18n = useI18n();
 const { t } = i18n;
 const router = useRouter();
 
-// Opens on the recommended savings (spending that could be cut back); 'All' shows every bubble.
-const onlyFlexible = ref(true);
+// Opens on 'All' (every bubble); 'Recommended savings' narrows to spending that could be cut back.
+const onlyFlexible = ref(false);
 const selected = ref<string | null>(null);
 const overview = computed(() => categoryShares(monthlySpending));
 const shown = computed(() =>
